@@ -26,6 +26,11 @@
         "season_number": 2,
         "name": "第二季",
         "episode_count": 24
+      },
+      {
+        "season_number": 3,
+        "name": "第三季",
+        "episode_count": 24
       }
     ]
   },
